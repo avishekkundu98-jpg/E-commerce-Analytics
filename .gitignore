@@ -1,0 +1,21 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+
+# PyCharm settings
+.idea/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
