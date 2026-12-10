@@ -89,7 +89,7 @@ Contains analytical queries utilizing aggregations, `GROUP BY`, `JOIN`s, subquer
 
 ### 4. Exploratory Data Analysis (`notebooks/eda_analysis.ipynb`)
 [![Open In Colab](https://google.com)](https://colab.research.google.com/drive/1NwOW_OVj_-fVtIDT-TuYWPvAbXDV7gbM?usp=sharing)
-Executed in Google Colab connected directly to the MySQL database using `Matplotlib` and `Seaborn`:
+Executed in Google Colab connected directly to the MySQL database using `mysql-connector`:
 * **Univariate Distributions:** Plotted distributions for `price`, `rating`, `discount_percentage`, and `stock`.
 * **Multivariate Correlation:** Analyzed relationships between price, rating, stock, and discount using scatter plots across both global and category-level views.
 
